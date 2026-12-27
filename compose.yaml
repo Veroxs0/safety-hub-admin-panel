@@ -1,0 +1,11 @@
+# services:
+#   mysql:
+#     image: 'mysql:latest'
+#     environment:
+#       - 'MYSQL_DATABASE=safe'
+#       - 'MYSQL_PASSWORD=ahmed555@_'
+#       - 'MYSQL_ROOT_PASSWORD=ahmed555@_'
+      
+#     ports:
+#       - '3307:3306'
+      
